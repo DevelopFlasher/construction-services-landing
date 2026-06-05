@@ -1,8 +1,8 @@
-# Construction Services Landing
+# Лендинг строительных услуг
 
-A static landing page for a construction and equipment services company. The project uses Bootstrap, custom CSS, image assets, a carousel, and a responsive single-page layout.
+Адаптивный статический лендинг для компании в сфере строительных и технических услуг. Проект собран на обычной HTML/CSS/JS-структуре с Bootstrap, слайдером, локальными изображениями и секциями контактов.
 
-## Tech Stack
+## Стек
 
 - HTML
 - CSS
@@ -11,29 +11,30 @@ A static landing page for a construction and equipment services company. The pro
 - Owl Carousel
 - Font Awesome
 
-## Features
+## Возможности
 
-- Responsive navigation
-- Hero section and service blocks
-- Image slider
-- Contact and map sections
-- Local static assets
+- Адаптивная навигация
+- Первый экран с основным предложением
+- Блоки услуг
+- Слайдер изображений
+- Контактный блок и карта
+- Локальные ассеты без сборщика
 
-## Run Locally
+## Запуск
 
-Open `index.html` in a browser or serve the directory with any static server:
+Можно открыть `index.html` напрямую или поднять статический сервер:
 
 ```bash
 python -m http.server 8080
 ```
 
-Then open:
+Адрес:
 
 ```text
 http://localhost:8080
 ```
 
-## Repository Structure
+## Структура
 
 ```text
 index.html
@@ -43,7 +44,7 @@ assets/img/
 assets/presets/
 ```
 
-## Portfolio Notes
+## Demo
 
-This project demonstrates a responsive static website with a traditional HTML/CSS/JS asset structure.
+GitHub Pages: https://developflasher.github.io/construction-services-landing/
 
